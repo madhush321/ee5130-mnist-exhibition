@@ -1,1 +1,0 @@
-# ee5130-mnist-exhibition
