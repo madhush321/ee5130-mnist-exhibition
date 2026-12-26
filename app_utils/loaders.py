@@ -109,29 +109,74 @@ def load_clustering_visual_bundle() -> Dict[str, np.ndarray]:
     return {k: d[k] for k in d.files}
 
 
+def _load_keras_portable(model_key: str, mpath: Path):
+    """
+    Rebuild exact saved Keras architectures in code and load pure-NumPy weights (*_weights.npz).
+    This avoids cross-version .keras config.json schema errors (e.g. keras-nightly 3.16 vs stable 3.x).
+    """
+    import tensorflow as tf
+    from tensorflow.keras import layers, models
+
+    wpath = mpath.with_name(mpath.stem + "_weights.npz")
+    if wpath.exists():
+        if model_key == "cnn_keras":
+            model = models.Sequential([
+                layers.Input(shape=(28, 28, 1)),
+                layers.Conv2D(32, (3, 3), padding="same", activation="relu"),
+                layers.MaxPooling2D((2, 2)),
+                layers.Conv2D(64, (3, 3), padding="same", activation="relu"),
+                layers.MaxPooling2D((2, 2)),
+                layers.Flatten(),
+                layers.Dense(128, activation="relu"),
+                layers.Dropout(0.3),
+                layers.Dense(10, activation="softmax"),
+            ], name="mnist_cnn")
+        elif model_key == "mlp_keras":
+            model = models.Sequential([
+                layers.Input(shape=(324,)),
+                layers.Dense(256, activation="relu"),
+                layers.Dropout(0.25),
+                layers.Dense(128, activation="relu"),
+                layers.Dropout(0.25),
+                layers.Dense(10, activation="softmax"),
+            ], name="mnist_mlp")
+        elif model_key == "encoder_32":
+            model = models.Sequential([
+                layers.Input(shape=(784,)),
+                layers.Dense(256, activation="relu"),
+                layers.Dense(128, activation="relu"),
+                layers.Dense(32, activation="linear"),
+            ], name="mnist_encoder")
+        else:
+            return tf.keras.models.load_model(mpath, compile=False)
+
+        wd = np.load(wpath)
+        weights = [wd[f"w{i}"] for i in range(len(wd.files))]
+        model.set_weights(weights)
+        return model
+
+    return tf.keras.models.load_model(mpath, compile=False)
+
+
 @st.cache_resource(show_spinner="Loading trained classification models...")
 def load_all_classifiers() -> Dict[str, Any]:
     """Load all 11 saved final classifiers from models/classification/."""
-    import tensorflow as tf
-
-    models: Dict[str, Any] = {}
+    models_dict: Dict[str, Any] = {}
     df = pd.read_csv(RESULTS_DIR / "classification_test_results.csv")
     for r in df.itertuples():
         key = r.model_key
         mpath = PROJECT_ROOT / r.model_file
         if mpath.suffix == ".keras":
-            models[key] = tf.keras.models.load_model(mpath, compile=False)
+            models_dict[key] = _load_keras_portable(key, mpath)
         else:
-            models[key] = joblib.load(mpath)
-    return models
+            models_dict[key] = joblib.load(mpath)
+    return models_dict
 
 
 @st.cache_resource(show_spinner="Loading saved preprocessors (PCA & encoder)...")
 def load_preprocessors() -> Dict[str, Any]:
-    import tensorflow as tf
-
     pca_200 = joblib.load(PREP_MODELS_DIR / "pca_200.joblib")
-    encoder_32 = tf.keras.models.load_model(PREP_MODELS_DIR / "encoder_d32.keras", compile=False)
+    encoder_32 = _load_keras_portable("encoder_32", PREP_MODELS_DIR / "encoder_d32.keras")
     return {"pca_200": pca_200, "encoder_32": encoder_32}
 
 
