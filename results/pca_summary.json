@@ -1,0 +1,20 @@
+{
+  "fitted_on": "X_train_norm (50,000 samples only; centered by PCA, no variance scaling to avoid amplifying border noise)",
+  "svd_solver": "randomized",
+  "random_state": 42,
+  "pca_cumulative_explained_variance": {
+    "pca_30": 0.7306771874427795,
+    "pca_50": 0.8247666358947754,
+    "pca_100": 0.9146646857261658,
+    "pca_150": 0.9483843445777893
+  },
+  "pca_200_cumulative_explained_variance": 0.9661309719085693,
+  "hog_config": {
+    "cell_size": 7,
+    "block_size": 2,
+    "orientations": 9,
+    "unsigned_0_180": true,
+    "block_norm": "L2-Hys (clip=0.2)",
+    "feature_dim": 324
+  }
+}

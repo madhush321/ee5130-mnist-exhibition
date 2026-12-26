@@ -1,0 +1,21 @@
+{
+  "architecture": "Dense(784->256->128->32->128->256->784)",
+  "activations": "relu (hidden), linear (latent), sigmoid (output)",
+  "loss": "mse",
+  "optimizer": "Adam(lr=1e-3)",
+  "batch_size": 256,
+  "max_epochs": 25,
+  "epochs_run": 25,
+  "latent_dim": 32,
+  "labels_used": false,
+  "fitted_on": "X_train_norm (50,000 samples only); val_loss used solely for early stopping",
+  "train_time_sec": 47.384,
+  "encode_all_time_sec": 0.702,
+  "train_mse": 0.006368330214172602,
+  "val_mse": 0.006657653022557497,
+  "test_mse": 0.006460690405219793,
+  "autoencoder_size_kb": 5629.29,
+  "encoder_size_kb": 950.08,
+  "n_params_total": 476720,
+  "n_params_encoder": 237984
+}

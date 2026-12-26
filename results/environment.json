@@ -1,0 +1,35 @@
+{
+  "seed": 42,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "processor": "Intel64 Family 6 Model 186 Stepping 3, GenuineIntel",
+  "python_version": "3.14.5",
+  "cpu_physical_cores": 10,
+  "cpu_logical_cores": 12,
+  "ram_total_gb": 15.63,
+  "packages": {
+    "numpy": "2.4.6",
+    "scipy": "1.18.1",
+    "pandas": "3.0.6",
+    "scikit-learn": "1.9.1",
+    "matplotlib": "3.11.0",
+    "tensorflow": "2.22.0-rc0",
+    "keras": "3.16.0.dev2026102604",
+    "umap-learn": "0.5.12",
+    "joblib": "1.6.0",
+    "pillow": "12.2.0",
+    "tqdm": "4.70.1"
+  },
+  "splits": {
+    "official_train": 60000,
+    "train_split": 50000,
+    "val_split": 10000,
+    "official_test": 10000
+  },
+  "documented_subsets": {
+    "clf_feature_comparison_train_subset": 15000,
+    "clf_expensive_tuning_train_subset": 15000,
+    "clu_main_shared_train_subset": 5000,
+    "clu_full_scalability_train_size": 50000
+  },
+  "tf_gpus": []
+}

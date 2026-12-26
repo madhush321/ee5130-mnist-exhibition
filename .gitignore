@@ -1,0 +1,14 @@
+# Large caches excluded for GitHub (100 MB limit) & Streamlit Community Cloud.
+# The live exhibition app uses the compact 2.69 MB data/clu_sub_features.npz instead.
+data/features_cache.npz
+data/ae_latent_d32.npz
+
+# Local tunnel binary & QA screenshots
+bin/
+report_qa_pages/
+
+# Python / OS noise
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

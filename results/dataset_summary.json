@@ -1,0 +1,87 @@
+{
+  "source": "OpenML mnist_784 v1 (first 60,000 official train, last 10,000 official test)",
+  "seed": 42,
+  "pixel_min": 0.0,
+  "pixel_max": 255.0,
+  "n_train": 50000,
+  "n_val": 10000,
+  "n_test": 10000,
+  "train_class_counts": {
+    "0": 4936,
+    "1": 5618,
+    "2": 4965,
+    "3": 5109,
+    "4": 4868,
+    "5": 4518,
+    "6": 4932,
+    "7": 5221,
+    "8": 4876,
+    "9": 4957
+  },
+  "val_class_counts": {
+    "0": 987,
+    "1": 1124,
+    "2": 993,
+    "3": 1022,
+    "4": 974,
+    "5": 903,
+    "6": 986,
+    "7": 1044,
+    "8": 975,
+    "9": 992
+  },
+  "test_class_counts": {
+    "0": 980,
+    "1": 1135,
+    "2": 1032,
+    "3": 1010,
+    "4": 982,
+    "5": 892,
+    "6": 958,
+    "7": 1028,
+    "8": 974,
+    "9": 1009
+  },
+  "subsets": {
+    "clf_feat_sub_size": 15000,
+    "clf_feat_sub_counts": {
+      "0": 1481,
+      "1": 1685,
+      "2": 1490,
+      "3": 1533,
+      "4": 1460,
+      "5": 1355,
+      "6": 1480,
+      "7": 1566,
+      "8": 1463,
+      "9": 1487
+    },
+    "clf_tune_sub_size": 15000,
+    "clf_tune_sub_counts": {
+      "0": 1481,
+      "1": 1685,
+      "2": 1490,
+      "3": 1533,
+      "4": 1460,
+      "5": 1355,
+      "6": 1480,
+      "7": 1566,
+      "8": 1463,
+      "9": 1487
+    },
+    "clu_main_sub_size": 5000,
+    "clu_main_sub_counts": {
+      "0": 494,
+      "1": 562,
+      "2": 496,
+      "3": 511,
+      "4": 487,
+      "5": 452,
+      "6": 493,
+      "7": 522,
+      "8": 487,
+      "9": 496
+    }
+  },
+  "no_leakage_protocol": "All scalers, PCA transformers, and the unsupervised autoencoder are fitted exclusively on the 50,000-sample training split. The 10,000-sample validation split is used only for hyperparameter tuning and early stopping. The 10,000-sample official test split is reserved strictly for final model evaluation."
+}

@@ -1,0 +1,111 @@
+model_key,model,digit,precision,recall,f1,support
+logistic_regression,Logistic Regression,0,0.982828,0.992857,0.987817,980
+logistic_regression,Logistic Regression,1,0.987665,0.987665,0.987665,1135
+logistic_regression,Logistic Regression,2,0.974831,0.975775,0.975303,1032
+logistic_regression,Logistic Regression,3,0.969548,0.977228,0.973373,1010
+logistic_regression,Logistic Regression,4,0.973577,0.97556,0.974568,982
+logistic_regression,Logistic Regression,5,0.975474,0.980942,0.9782,892
+logistic_regression,Logistic Regression,6,0.986287,0.975992,0.981112,958
+logistic_regression,Logistic Regression,7,0.970789,0.969844,0.970316,1028
+logistic_regression,Logistic Regression,8,0.967179,0.968172,0.967676,974
+logistic_regression,Logistic Regression,9,0.969789,0.95441,0.962038,1009
+knn,k-NN,0,0.980924,0.996939,0.988866,980
+knn,k-NN,1,0.989409,0.987665,0.988536,1135
+knn,k-NN,2,0.985222,0.968992,0.97704,1032
+knn,k-NN,3,0.958824,0.968317,0.963547,1010
+knn,k-NN,4,0.990486,0.954175,0.971992,982
+knn,k-NN,5,0.98504,0.959641,0.972175,892
+knn,k-NN,6,0.981386,0.990605,0.985974,958
+knn,k-NN,7,0.973555,0.966926,0.970229,1028
+knn,k-NN,8,0.961224,0.967146,0.964176,974
+knn,k-NN,9,0.935423,0.976214,0.955383,1009
+svm_linear,SVM (Linear),0,0.983838,0.993878,0.988832,980
+svm_linear,SVM (Linear),1,0.991189,0.991189,0.991189,1135
+svm_linear,SVM (Linear),2,0.977713,0.977713,0.977713,1032
+svm_linear,SVM (Linear),3,0.976261,0.977228,0.976744,1010
+svm_linear,SVM (Linear),4,0.972561,0.974542,0.97355,982
+svm_linear,SVM (Linear),5,0.979775,0.977578,0.978676,892
+svm_linear,SVM (Linear),6,0.987408,0.982255,0.984825,958
+svm_linear,SVM (Linear),7,0.968811,0.966926,0.967868,1028
+svm_linear,SVM (Linear),8,0.965447,0.975359,0.970378,974
+svm_linear,SVM (Linear),9,0.966834,0.953419,0.96008,1009
+svm_rbf,SVM (RBF),0,0.992864,0.993878,0.993371,980
+svm_rbf,SVM (RBF),1,0.989446,0.991189,0.990317,1135
+svm_rbf,SVM (RBF),2,0.992233,0.99031,0.991271,1032
+svm_rbf,SVM (RBF),3,0.984205,0.987129,0.985665,1010
+svm_rbf,SVM (RBF),4,0.981726,0.984725,0.983223,982
+svm_rbf,SVM (RBF),5,0.98991,0.98991,0.98991,892
+svm_rbf,SVM (RBF),6,0.992647,0.98643,0.989529,958
+svm_rbf,SVM (RBF),7,0.986408,0.988327,0.987366,1028
+svm_rbf,SVM (RBF),8,0.974593,0.9846,0.979571,974
+svm_rbf,SVM (RBF),9,0.982932,0.970268,0.976559,1009
+decision_tree,Decision Tree,0,0.889225,0.90102,0.895084,980
+decision_tree,Decision Tree,1,0.955106,0.955947,0.955526,1135
+decision_tree,Decision Tree,2,0.856,0.829457,0.84252,1032
+decision_tree,Decision Tree,3,0.816822,0.865347,0.840385,1010
+decision_tree,Decision Tree,4,0.875642,0.867617,0.871611,982
+decision_tree,Decision Tree,5,0.853303,0.85426,0.853782,892
+decision_tree,Decision Tree,6,0.891235,0.881002,0.886089,958
+decision_tree,Decision Tree,7,0.877,0.853113,0.864892,1028
+decision_tree,Decision Tree,8,0.827622,0.818275,0.822922,974
+decision_tree,Decision Tree,9,0.83122,0.8444,0.837758,1009
+random_forest,Random Forest,0,0.972919,0.989796,0.981285,980
+random_forest,Random Forest,1,0.982441,0.985903,0.984169,1135
+random_forest,Random Forest,2,0.970135,0.975775,0.972947,1032
+random_forest,Random Forest,3,0.950581,0.971287,0.960823,1010
+random_forest,Random Forest,4,0.964646,0.972505,0.96856,982
+random_forest,Random Forest,5,0.98389,0.95852,0.971039,892
+random_forest,Random Forest,6,0.984293,0.981211,0.98275,958
+random_forest,Random Forest,7,0.970703,0.966926,0.968811,1028
+random_forest,Random Forest,8,0.96814,0.967146,0.967643,974
+random_forest,Random Forest,9,0.966429,0.941526,0.953815,1009
+gradient_boosting,Gradient Boosting (HGB),0,0.982828,0.992857,0.987817,980
+gradient_boosting,Gradient Boosting (HGB),1,0.989455,0.99207,0.990761,1135
+gradient_boosting,Gradient Boosting (HGB),2,0.981535,0.978682,0.980107,1032
+gradient_boosting,Gradient Boosting (HGB),3,0.983152,0.982178,0.982665,1010
+gradient_boosting,Gradient Boosting (HGB),4,0.973658,0.978615,0.97613,982
+gradient_boosting,Gradient Boosting (HGB),5,0.984216,0.9787,0.98145,892
+gradient_boosting,Gradient Boosting (HGB),6,0.990466,0.975992,0.983176,958
+gradient_boosting,Gradient Boosting (HGB),7,0.978495,0.973735,0.976109,1028
+gradient_boosting,Gradient Boosting (HGB),8,0.960725,0.979466,0.970005,974
+gradient_boosting,Gradient Boosting (HGB),9,0.975,0.966303,0.970632,1009
+naive_bayes,Naive Bayes,0,0.917404,0.952041,0.934402,980
+naive_bayes,Naive Bayes,1,0.932886,0.979736,0.955737,1135
+naive_bayes,Naive Bayes,2,0.941598,0.890504,0.915339,1032
+naive_bayes,Naive Bayes,3,0.913086,0.925743,0.919371,1010
+naive_bayes,Naive Bayes,4,0.96767,0.88391,0.923896,982
+naive_bayes,Naive Bayes,5,0.94958,0.886771,0.917101,892
+naive_bayes,Naive Bayes,6,0.969345,0.957203,0.963235,958
+naive_bayes,Naive Bayes,7,0.934409,0.845331,0.88764,1028
+naive_bayes,Naive Bayes,8,0.846304,0.893224,0.869131,974
+naive_bayes,Naive Bayes,9,0.812446,0.931615,0.867959,1009
+lda,LDA,0,0.970942,0.988776,0.979778,980
+lda,LDA,1,0.994667,0.985903,0.990265,1135
+lda,LDA,2,0.975345,0.958333,0.966764,1032
+lda,LDA,3,0.951124,0.963366,0.957206,1010
+lda,LDA,4,0.97266,0.941955,0.957062,982
+lda,LDA,5,0.975834,0.950673,0.963089,892
+lda,LDA,6,0.977941,0.971816,0.974869,958
+lda,LDA,7,0.963489,0.924125,0.943396,1028
+lda,LDA,8,0.925926,0.975359,0.95,974
+lda,LDA,9,0.90625,0.948464,0.926877,1009
+mlp_keras,MLP (Keras),0,0.990863,0.995918,0.993384,980
+mlp_keras,MLP (Keras),1,0.986002,0.992952,0.989464,1135
+mlp_keras,MLP (Keras),2,0.989331,0.988372,0.988851,1032
+mlp_keras,MLP (Keras),3,0.965318,0.992079,0.978516,1010
+mlp_keras,MLP (Keras),4,0.990683,0.974542,0.982546,982
+mlp_keras,MLP (Keras),5,0.985426,0.985426,0.985426,892
+mlp_keras,MLP (Keras),6,0.991561,0.981211,0.986359,958
+mlp_keras,MLP (Keras),7,0.979671,0.984436,0.982048,1028
+mlp_keras,MLP (Keras),8,0.977178,0.967146,0.972136,974
+mlp_keras,MLP (Keras),9,0.974,0.965312,0.969637,1009
+cnn_keras,CNN (Keras),0,0.989858,0.995918,0.992879,980
+cnn_keras,CNN (Keras),1,0.997345,0.992952,0.995143,1135
+cnn_keras,CNN (Keras),2,0.990366,0.996124,0.993237,1032
+cnn_keras,CNN (Keras),3,0.994048,0.992079,0.993062,1010
+cnn_keras,CNN (Keras),4,0.994893,0.991853,0.993371,982
+cnn_keras,CNN (Keras),5,0.974697,0.993274,0.983898,892
+cnn_keras,CNN (Keras),6,0.990586,0.988518,0.989551,958
+cnn_keras,CNN (Keras),7,0.99221,0.991245,0.991727,1028
+cnn_keras,CNN (Keras),8,0.990722,0.986653,0.988683,974
+cnn_keras,CNN (Keras),9,0.994985,0.983152,0.989033,1009

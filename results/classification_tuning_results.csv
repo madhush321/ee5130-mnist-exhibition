@@ -1,0 +1,135 @@
+model,feature,params,n_train_fit,val_accuracy,val_f1_macro,train_time_sec
+Logistic Regression,norm,C=0.1,15000,0.9136,0.9126944661188434,2.403
+Logistic Regression,norm,C=1.0,15000,0.9057,0.9045198675793825,2.96
+Logistic Regression,norm,C=5.0,15000,0.8941,0.8925674299470823,4.511
+Logistic Regression,pca_100,C=0.1,15000,0.9102,0.9091731226658221,0.327
+Logistic Regression,pca_100,C=1.0,15000,0.9104,0.9093506207662344,0.44
+Logistic Regression,pca_100,C=5.0,15000,0.91,0.9088983632266474,0.524
+Logistic Regression,hog,C=0.1,15000,0.9516,0.9514931449544827,0.753
+Logistic Regression,hog,C=1.0,15000,0.9645,0.9643652180246584,0.929
+Logistic Regression,hog,C=5.0,15000,0.9661,0.9659418404731026,0.961
+k-NN,norm,"k=1, weights=uniform",15000,0.954,0.9536620997613079,0.006
+k-NN,norm,"k=1, weights=distance",15000,0.954,0.9536620997613079,0.015
+k-NN,norm,"k=3, weights=uniform",15000,0.9529,0.9526640008598483,0.011
+k-NN,norm,"k=3, weights=distance",15000,0.9554,0.9552026667238378,0.007
+k-NN,norm,"k=5, weights=uniform",15000,0.952,0.951904439399162,0.016
+k-NN,norm,"k=5, weights=distance",15000,0.955,0.9549042997286243,0.015
+k-NN,norm,"k=7, weights=uniform",15000,0.9487,0.9486665722497853,0.016
+k-NN,norm,"k=7, weights=distance",15000,0.9508,0.9507811366811115,0.008
+k-NN,norm,"k=9, weights=uniform",15000,0.948,0.9480468438375906,0.007
+k-NN,norm,"k=9, weights=distance",15000,0.9493,0.9494220880222397,0.006
+k-NN,pca_50,"k=1, weights=uniform",15000,0.9634,0.9631100671736054,0.003
+k-NN,pca_50,"k=1, weights=distance",15000,0.9634,0.9631100671736054,0.002
+k-NN,pca_50,"k=3, weights=uniform",15000,0.9603,0.9600194762795855,0.003
+k-NN,pca_50,"k=3, weights=distance",15000,0.9628,0.9625328168600771,0.003
+k-NN,pca_50,"k=5, weights=uniform",15000,0.9614,0.9611798711462466,0.002
+k-NN,pca_50,"k=5, weights=distance",15000,0.9635,0.963318503621531,0.002
+k-NN,pca_50,"k=7, weights=uniform",15000,0.9598,0.9596591412557677,0.003
+k-NN,pca_50,"k=7, weights=distance",15000,0.9624,0.9623027906034943,0.001
+k-NN,pca_50,"k=9, weights=uniform",15000,0.9578,0.9577053801074346,0.003
+k-NN,pca_50,"k=9, weights=distance",15000,0.9603,0.9602594126181764,0.002
+k-NN,hog,"k=1, weights=uniform",15000,0.9662,0.9660554918534798,0.008
+k-NN,hog,"k=1, weights=distance",15000,0.9662,0.9660554918534798,0.008
+k-NN,hog,"k=3, weights=uniform",15000,0.9699,0.9698449416172268,0.008
+k-NN,hog,"k=3, weights=distance",15000,0.9704,0.9703595182349609,0.004
+k-NN,hog,"k=5, weights=uniform",15000,0.9691,0.9690417035044152,0.004
+k-NN,hog,"k=5, weights=distance",15000,0.9696,0.9695820832969233,0.008
+k-NN,hog,"k=7, weights=uniform",15000,0.9702,0.9701876928521525,0.008
+k-NN,hog,"k=7, weights=distance",15000,0.9706,0.9705826108857007,0.008
+k-NN,hog,"k=9, weights=uniform",15000,0.9694,0.9693592216147999,0.007
+k-NN,hog,"k=9, weights=distance",15000,0.9692,0.9691748893465449,0.008
+SVM (Linear),norm,C=0.05,15000,0.9055,0.9040958000991248,3.27
+SVM (Linear),norm,C=0.2,15000,0.9013,0.8999464699215183,4.653
+SVM (Linear),norm,C=1.0,15000,0.8945,0.8930987783920992,5.938
+SVM (Linear),pca_100,C=0.05,15000,0.902,0.9003018820594237,2.481
+SVM (Linear),pca_100,C=0.2,15000,0.9028,0.9010662214213369,2.315
+SVM (Linear),pca_100,C=1.0,15000,0.9027,0.9009793925231376,2.772
+SVM (Linear),hog,C=0.05,15000,0.9595,0.9594078270249075,2.727
+SVM (Linear),hog,C=0.2,15000,0.9659,0.9657690698480158,3.115
+SVM (Linear),hog,C=1.0,15000,0.9677,0.9675540834522975,2.905
+SVM (RBF),pca_50,"C=1.0, gamma=scale",15000,0.9714,0.9712530936117203,1.807
+SVM (RBF),pca_50,"C=1.0, gamma=0.05",15000,0.9766,0.976454556489218,3.694
+SVM (RBF),pca_50,"C=5.0, gamma=scale",15000,0.9774,0.9772036026603728,1.748
+SVM (RBF),pca_50,"C=5.0, gamma=0.05",15000,0.9799,0.9796803856023409,3.671
+SVM (RBF),pca_50,"C=10.0, gamma=scale",15000,0.9774,0.977201893389742,1.812
+SVM (RBF),pca_50,"C=10.0, gamma=0.05",15000,0.9797,0.9794721086107459,3.71
+SVM (RBF),hog,"C=1.0, gamma=scale",15000,0.9797,0.9796025495022944,5.732
+SVM (RBF),hog,"C=1.0, gamma=0.05",15000,0.9705,0.9703800374977872,6.739
+SVM (RBF),hog,"C=5.0, gamma=scale",15000,0.9818,0.9816929248811826,4.948
+SVM (RBF),hog,"C=5.0, gamma=0.05",15000,0.9775,0.9773856765627167,3.226
+SVM (RBF),hog,"C=10.0, gamma=scale",15000,0.982,0.9819085860483211,4.055
+SVM (RBF),hog,"C=10.0, gamma=0.05",15000,0.9777,0.9775804452423431,3.132
+SVM (RBF),norm,"C=5.0, gamma=scale",15000,0.9728,0.9726196445327844,40.858
+Decision Tree,norm,"max_depth=12, min_leaf=1",15000,0.8297,0.8272870628026775,2.443
+Decision Tree,norm,"max_depth=12, min_leaf=5",15000,0.8297,0.8272704132707872,2.316
+Decision Tree,norm,"max_depth=20, min_leaf=1",15000,0.8297,0.8271712821589858,2.956
+Decision Tree,norm,"max_depth=20, min_leaf=5",15000,0.8304,0.8279075588029201,2.826
+Decision Tree,norm,"max_depth=None, min_leaf=1",15000,0.8264,0.8239317373030456,3.238
+Decision Tree,norm,"max_depth=None, min_leaf=5",15000,0.8315,0.828977143180027,2.746
+Decision Tree,pca_50,"max_depth=12, min_leaf=1",15000,0.7959,0.7936659660946698,0.859
+Decision Tree,pca_50,"max_depth=12, min_leaf=5",15000,0.7933,0.7907435774743579,0.838
+Decision Tree,pca_50,"max_depth=20, min_leaf=1",15000,0.7939,0.7906890939074284,1.121
+Decision Tree,pca_50,"max_depth=20, min_leaf=5",15000,0.7963,0.7930185320149888,0.999
+Decision Tree,pca_50,"max_depth=None, min_leaf=1",15000,0.7935,0.7902953560349734,1.167
+Decision Tree,pca_50,"max_depth=None, min_leaf=5",15000,0.797,0.7938451556543957,0.995
+Decision Tree,hog,"max_depth=12, min_leaf=1",15000,0.8321,0.8308331989289346,3.466
+Decision Tree,hog,"max_depth=12, min_leaf=5",15000,0.8313,0.829714280168003,3.489
+Decision Tree,hog,"max_depth=20, min_leaf=1",15000,0.8354,0.8336216388084082,4.532
+Decision Tree,hog,"max_depth=20, min_leaf=5",15000,0.8328,0.8309391807135513,4.158
+Decision Tree,hog,"max_depth=None, min_leaf=1",15000,0.8277,0.8259028297406745,4.951
+Decision Tree,hog,"max_depth=None, min_leaf=5",15000,0.8326,0.8307561166457944,4.321
+Random Forest,norm,"n_est=100, max_depth=20",15000,0.9547,0.9543914175924112,1.227
+Random Forest,norm,"n_est=100, max_depth=None",15000,0.9544,0.9540992259480998,1.205
+Random Forest,norm,"n_est=200, max_depth=20",15000,0.956,0.9557078517951358,2.279
+Random Forest,norm,"n_est=200, max_depth=None",15000,0.9572,0.9569462631847333,2.38
+Random Forest,hog,"n_est=100, max_depth=20",15000,0.9623,0.962051688755165,2.149
+Random Forest,hog,"n_est=100, max_depth=None",15000,0.9614,0.9611698947994334,2.183
+Random Forest,hog,"n_est=200, max_depth=20",15000,0.9633,0.96311990385017,4.143
+Random Forest,hog,"n_est=200, max_depth=None",15000,0.9633,0.9630964316344887,4.267
+Gradient Boosting (HGB),pca_50,"max_iter=100, lr=0.05",15000,0.9379,0.9373219972837591,4.138
+Gradient Boosting (HGB),pca_50,"max_iter=100, lr=0.1",15000,0.9498,0.9494127688943299,4.404
+Gradient Boosting (HGB),pca_50,"max_iter=200, lr=0.05",15000,0.9484,0.9480763190001109,8.521
+Gradient Boosting (HGB),pca_50,"max_iter=200, lr=0.1",15000,0.9507,0.9503012720233477,4.381
+Gradient Boosting (HGB),hog,"max_iter=100, lr=0.05",15000,0.966,0.9658006971441884,30.433
+Gradient Boosting (HGB),hog,"max_iter=100, lr=0.1",15000,0.9705,0.9703505749898038,24.445
+Gradient Boosting (HGB),hog,"max_iter=200, lr=0.05",15000,0.9691,0.9689377064168834,40.933
+Gradient Boosting (HGB),hog,"max_iter=200, lr=0.1",15000,0.9705,0.9703505749898038,41.676
+Naive Bayes,norm,var_smoothing=1e-09,15000,0.5661,0.5183260832995177,0.136
+Naive Bayes,norm,var_smoothing=1e-06,15000,0.6193,0.5902889543629303,0.136
+Naive Bayes,norm,var_smoothing=0.0001,15000,0.6818,0.6679815088586482,0.14
+Naive Bayes,norm,var_smoothing=0.01,15000,0.7726,0.7697077229427585,0.125
+Naive Bayes,norm,var_smoothing=0.1,15000,0.7937,0.7922149103009302,0.12
+Naive Bayes,pca_50,var_smoothing=1e-09,15000,0.8713,0.8703708824319836,0.014
+Naive Bayes,pca_50,var_smoothing=1e-06,15000,0.8713,0.8703708824319836,0.008
+Naive Bayes,pca_50,var_smoothing=0.0001,15000,0.8713,0.87036275013055,0.012
+Naive Bayes,pca_50,var_smoothing=0.01,15000,0.8673,0.8660797944972487,0.009
+Naive Bayes,pca_50,var_smoothing=0.1,15000,0.8145,0.8147506907778048,0.01
+Naive Bayes,pca_100,var_smoothing=1e-09,15000,0.8703,0.8701617082671855,0.013
+Naive Bayes,pca_100,var_smoothing=1e-06,15000,0.8704,0.8702622416373614,0.014
+Naive Bayes,pca_100,var_smoothing=0.0001,15000,0.8708,0.8706536567430463,0.012
+Naive Bayes,pca_100,var_smoothing=0.01,15000,0.8645,0.863265291621399,0.016
+Naive Bayes,pca_100,var_smoothing=0.1,15000,0.778,0.7797853303754685,0.013
+Naive Bayes,hog,var_smoothing=1e-09,15000,0.8708,0.8718688634253408,0.059
+Naive Bayes,hog,var_smoothing=1e-06,15000,0.8819,0.8824463789502204,0.048
+Naive Bayes,hog,var_smoothing=0.0001,15000,0.8875,0.8879205065012309,0.056
+Naive Bayes,hog,var_smoothing=0.01,15000,0.9056,0.9059116201414351,0.066
+Naive Bayes,hog,var_smoothing=0.1,15000,0.9104,0.9106117670366549,0.076
+LDA,norm,solver=svd,15000,0.8563,0.8551242642989726,1.727
+LDA,norm,"solver=lsqr, shrinkage=auto",15000,0.8695,0.8683907717226569,1.234
+LDA,norm,"solver=lsqr, shrinkage=0.1",15000,0.8672,0.8661553001993767,1.676
+LDA,pca_50,solver=svd,15000,0.8601,0.8589810447098902,0.053
+LDA,pca_50,"solver=lsqr, shrinkage=auto",15000,0.8603,0.8591869969527799,0.064
+LDA,pca_50,"solver=lsqr, shrinkage=0.1",15000,0.8599,0.8588265167503458,0.025
+LDA,pca_100,solver=svd,15000,0.8679,0.8667001924507192,0.126
+LDA,pca_100,"solver=lsqr, shrinkage=auto",15000,0.8682,0.866946831849743,0.071
+LDA,pca_100,"solver=lsqr, shrinkage=0.1",15000,0.868,0.866928485835694,0.036
+LDA,hog,solver=svd,15000,0.956,0.955929636330351,2.068
+LDA,hog,"solver=lsqr, shrinkage=auto",15000,0.9558,0.9557197648166127,0.541
+LDA,hog,"solver=lsqr, shrinkage=0.1",15000,0.9519,0.9518367559025366,0.295
+MLP (Keras),norm,"units=(256, 128), dropout=0.2, lr=0.001, ep=9",50000,0.9783,0.9781285025467584,33.325
+MLP (Keras),norm,"units=(512, 256), dropout=0.25, lr=0.001, ep=11",50000,0.9798,0.9797373465986775,56.575
+MLP (Keras),norm,"units=(512, 256, 128), dropout=0.3, lr=0.001, ep=11",50000,0.9801,0.9800215380167815,63.215
+MLP (Keras),hog,"units=(256, 128), dropout=0.25, lr=0.001, ep=16",50000,0.9821,0.9820256323965818,35.635
+CNN (Keras),img2d,"filters=(32, 64), dense=128, bn=False, drop=0.3, lr=0.001, ep=10",50000,0.9901,0.98998683000193,226.307
+CNN (Keras),img2d,"filters=(32, 64), dense=128, bn=True, drop=0.35, lr=0.001, ep=7",50000,0.9862,0.9861700980136956,316.875
+CNN (Keras),img2d,"filters=(32, 64), dense=256, bn=True, drop=0.4, lr=0.0005, ep=5",50000,0.9865,0.9864045755989246,310.604

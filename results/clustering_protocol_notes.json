@@ -1,0 +1,8 @@
+{
+  "shared_subset_size": 5000,
+  "subset_source": "Stratified subset of the 50,000-sample training split (seed=42)",
+  "labels_used_during_fitting": false,
+  "internal_metric_comparability_warning": "Silhouette Score, Davies-Bouldin Index, Calinski-Harabasz Index, and WCSS depend on the geometry and scale of the input feature space. They are ONLY comparable across clustering algorithms evaluated on the EXACT SAME feature representation, and are NOT directly comparable across raw, norm, pca_50, and ae_32.",
+  "wcss_applicability": "WCSS (inertia) is reported only for centroid-based objectives (k-Means and Mini-Batch k-Means) and left NaN for GMM, Agglomerative, Spectral, and DBSCAN.",
+  "dbscan_selection_criterion": "For the summary comparison matrix, DBSCAN (eps, min_samples) was chosen per feature space purely by highest non-noise Silhouette score among runs producing >=2 clusters and <95% noise. All swept configs are recorded in clustering_dbscan_sweep.csv."
+}

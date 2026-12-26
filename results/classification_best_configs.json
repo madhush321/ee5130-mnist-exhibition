@@ -1,0 +1,132 @@
+{
+  "best_classical_configs": {
+    "logistic_regression": {
+      "model_name": "Logistic Regression",
+      "feature": "hog",
+      "params": {
+        "C": "5.0",
+        "max_iter": "250",
+        "solver": "lbfgs",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9661
+    },
+    "knn": {
+      "model_name": "k-NN",
+      "feature": "hog",
+      "params": {
+        "n_neighbors": "7",
+        "weights": "distance",
+        "n_jobs": "-1"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9706
+    },
+    "svm_linear": {
+      "model_name": "SVM (Linear)",
+      "feature": "hog",
+      "params": {
+        "C": "1.0",
+        "max_iter": "2500",
+        "dual": "auto",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9677
+    },
+    "svm_rbf": {
+      "model_name": "SVM (RBF)",
+      "feature": "hog",
+      "params": {
+        "kernel": "rbf",
+        "C": "10.0",
+        "gamma": "scale",
+        "decision_function_shape": "ovr",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.982
+    },
+    "decision_tree": {
+      "model_name": "Decision Tree",
+      "feature": "hog",
+      "params": {
+        "max_depth": "20",
+        "min_samples_leaf": "1",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.8354
+    },
+    "random_forest": {
+      "model_name": "Random Forest",
+      "feature": "hog",
+      "params": {
+        "n_estimators": "200",
+        "max_depth": "20",
+        "n_jobs": "-1",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9633
+    },
+    "gradient_boosting": {
+      "model_name": "Gradient Boosting (HGB)",
+      "feature": "hog",
+      "params": {
+        "max_iter": "100",
+        "learning_rate": "0.1",
+        "max_depth": "8",
+        "random_state": "42"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9705
+    },
+    "naive_bayes": {
+      "model_name": "Naive Bayes",
+      "feature": "hog",
+      "params": {
+        "var_smoothing": "0.1"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.9104
+    },
+    "lda": {
+      "model_name": "LDA",
+      "feature": "hog",
+      "params": {
+        "solver": "svd"
+      },
+      "use_full_train": true,
+      "val_accuracy_on_tune_subset": 0.956
+    }
+  },
+  "best_mlp": {
+    "best_val_acc": 0.9821,
+    "train_time_sec": 35.635151700116694,
+    "params_str": "units=(256, 128), dropout=0.25, lr=0.001, ep=16",
+    "cfg": {
+      "feature": "hog",
+      "hidden_units": "(256, 128)",
+      "dropout": "0.25",
+      "lr": "0.001",
+      "epochs": "20",
+      "batch_size": "128"
+    }
+  },
+  "best_cnn": {
+    "best_val_acc": 0.9901,
+    "train_time_sec": 226.30680789984763,
+    "params_str": "filters=(32, 64), dense=128, bn=False, drop=0.3, lr=0.001, ep=10",
+    "cfg": {
+      "filters": "(32, 64)",
+      "dense_units": "128",
+      "dropout": "0.3",
+      "lr": "0.001",
+      "use_bn": "False",
+      "epochs": "10",
+      "batch_size": "128"
+    }
+  }
+}

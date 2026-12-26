@@ -1,0 +1,10 @@
+{
+  "data_prep_sec": 6.873,
+  "features_sec": 19.453,
+  "autoencoder_sec": 50.066,
+  "clf_feature_comparison_sec": 497.158,
+  "clf_tuning_and_test_sec": 2459.233,
+  "clustering_sec": 266.841,
+  "plotting_sec": 20.331,
+  "total_sec": 3333.965
+}
