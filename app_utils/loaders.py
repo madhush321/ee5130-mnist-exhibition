@@ -165,7 +165,8 @@ def load_all_classifiers() -> Dict[str, Any]:
     df = pd.read_csv(RESULTS_DIR / "classification_test_results.csv")
     for r in df.itertuples():
         key = r.model_key
-        mpath = PROJECT_ROOT / r.model_file
+        rel_posix = str(r.model_file).replace("\\", "/")
+        mpath = PROJECT_ROOT.joinpath(*rel_posix.split("/"))
         if mpath.suffix == ".keras":
             models_dict[key] = _load_keras_portable(key, mpath)
         else:
