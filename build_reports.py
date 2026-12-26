@@ -157,11 +157,11 @@ def build_pdf(blocks: List[Block], out_path: Path) -> Dict[str, int]:
         # Platform link box
         plat_tbl = Table(
             [[Paragraph(
-                f'<b>Interactive Mini Exhibition Platform:</b> &nbsp; '
+                f'<b>Interactive Mini Exhibition Platform:</b><br/>'
                 f'<a href="{PLATFORM_URL}" color="{LINK_BLUE}"><u>{PLATFORM_URL}</u></a>',
-                ParagraphStyle("plat", parent=s_cover_sub, fontSize=9.5, leading=13, spaceAfter=0, textColor=colors.HexColor("#0F172A")),
+                ParagraphStyle("plat", parent=s_cover_sub, fontSize=8.3, leading=12.5, spaceAfter=0, textColor=colors.HexColor("#0F172A")),
             )]],
-            colWidths=[content_w * 0.88],
+            colWidths=[content_w * 0.94],
         )
         plat_tbl.setStyle(TableStyle([
             ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor(NAVY_LIGHT)),
@@ -670,10 +670,10 @@ def build_docx(blocks: List[Block], pdf_page_map: Dict[str, int], out_path: Path
     _set_cell_margins(cell, top=120, bottom=120, left=180, right=180)
     pp = cell.paragraphs[0]
     pp.alignment = WD_ALIGN_PARAGRAPH.CENTER
-    rpl = pp.add_run("Interactive Mini Exhibition Platform:  ")
+    rpl = pp.add_run("Interactive Mini Exhibition Platform:\n")
     rpl.bold = True
-    rpl.font.size = Pt(10)
-    _add_external_hyperlink(pp, PLATFORM_URL, PLATFORM_URL, bold=True, size_pt=10.0)
+    rpl.font.size = Pt(9.0)
+    _add_external_hyperlink(pp, PLATFORM_URL, PLATFORM_URL, bold=True, size_pt=8.4)
 
     # Team members table
     p = doc.add_paragraph()

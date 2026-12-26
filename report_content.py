@@ -22,7 +22,7 @@ REPORT_TITLE = (
     "Unsupervised Clustering Techniques Using the MNIST Dataset"
 )
 COURSE_LABEL = "EE5130: Artificial Intelligence and Machine Learning — Mini Project Technical Report"
-PLATFORM_URL = "https://chubby-charged-travis-stop.trycloudflare.com"
+PLATFORM_URL = "https://ee5130-mnist-exhibition-fbemnk7hvuq6qkx248lpaa.streamlit.app"
 SUBMISSION_DATE = "December 2026"
 
 TEAM_MEMBERS: List[Tuple[str, str]] = [

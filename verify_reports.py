@@ -43,7 +43,7 @@ def main() -> None:
     pdf_joined = "\n".join(full_pdf_text)
     print(f"PDF internal links: {int_links}")
     print(f"PDF external links ({len(ext_links)}): {sorted(set(u for _, u in ext_links))}")
-    assert any("https://chubby-charged-travis-stop.trycloudflare.com" in u for _, u in ext_links), "Missing platform URL link in PDF!"
+    assert any("https://ee5130-mnist-exhibition-fbemnk7hvuq6qkx248lpaa.streamlit.app" in u for _, u in ext_links), "Missing platform URL link in PDF!"
     assert int_links >= 40, f"Expected >=40 internal links (front page + TOC + LOT + LOF), got {int_links}"
 
     # 2. DOCX inspection
@@ -66,7 +66,7 @@ def main() -> None:
     n_bm = doc_xml.count("<w:bookmarkStart ")
     n_int_hl = doc_xml.count("w:anchor=")
     has_page_field = "PAGE" in footer_xml and "NUMPAGES" in footer_xml
-    has_url_rel = "https://chubby-charged-travis-stop.trycloudflare.com" in rels_xml
+    has_url_rel = "https://ee5130-mnist-exhibition-fbemnk7hvuq6qkx248lpaa.streamlit.app" in rels_xml
     print(f"DOCX tables: {len(dx.tables)} (includes cover/callout tables)")
     print(f"DOCX embedded images: {len(media_files)}")
     print(f"DOCX bookmarks: {n_bm}")
@@ -94,7 +94,7 @@ def main() -> None:
         "I.K.N.G. Kumara", "E/22/202",
         "B.M.G.I.M.B. Wijerathna", "E/22/435",
         "M.V.T. Pabasara", "E/22/264",
-        "https://chubby-charged-travis-stop.trycloudflare.com",
+        "https://ee5130-mnist-exhibition-fbemnk7hvuq6qkx248lpaa.streamlit.app",
         f"{ae['test_mse']:.6f}",
         f"{tim['total_sec']:.1f}",
     ]
